@@ -1,0 +1,71 @@
+# ==========================================
+# GameMaker - Arquivos Temporários e Cache
+# ==========================================
+*.yyp.bak
+*.yy.bak
+*.backup
+*.tmp
+*.log
+*.old
+
+# Pastas de cache e compilação local
+/cache/
+/output/
+/temp/
+/builds/
+/build/
+/export/
+/options/main/inherited/
+
+# ==========================================
+# Configurações Locais do Usuário (IDE)
+# ==========================================
+# Evita conflitos de janelas abertas e layouts entre PCs diferentes
+*.resource_order
+*.yyp.user
+*.yy.user
+.gm_local_settings
+/.gamemaker/
+
+# Se você usa o plugin/integração nativa de Git do GM
+.gm_git/
+
+# ==========================================
+# Builds e Executáveis Gerados
+# ==========================================
+*.win
+*.exe
+*.zip
+*.tar.gz
+*.apk
+*.aab
+*.ipa
+*.dmg
+*.app
+*.yyz
+
+# ==========================================
+# Sistemas Operacionais
+# ==========================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ==========================================
+# Editores de Código Externos (ex: VS Code)
+# ==========================================
+.vscode/
+.idea/

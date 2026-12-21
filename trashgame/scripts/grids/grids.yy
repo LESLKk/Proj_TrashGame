@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"grids",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"grids",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

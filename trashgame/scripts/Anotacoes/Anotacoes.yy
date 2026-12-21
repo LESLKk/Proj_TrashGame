@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Anotacoes",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Anotacoes",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

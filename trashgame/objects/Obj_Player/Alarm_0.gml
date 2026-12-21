@@ -1,0 +1,1 @@
+state = Scr_PlayerWalk;
