@@ -1,1 +1,1 @@
-drawn_map(grid, portas);
+drawn_map(grid, grid_ids, ports);
